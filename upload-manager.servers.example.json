@@ -1,0 +1,20 @@
+{
+  "bluehost": {
+    "name": "Bluehost",
+    "subtitle": "example.com",
+    "host": "your-sftp-host.example",
+    "port": 22,
+    "user": "username",
+    "auth": "key",
+    "key_path": "~/.ssh/id_rsa",
+    "key_passphrase_env": "BLUEHOST_KEY_PASSPHRASE",
+    "password": "OPTIONAL_FALLBACK_PLAINTEXT_OR_OMIT",
+    "remote_base": "/home/username/public_html",
+    "workspace": "public_html",
+    "queue_basename": "bluehost-queue.txt",
+    "log_basename": "bluehost-upload.log",
+    "ignore_dirs": [".vscode", ".cursor", ".claude", ".git", ".github", ".backups", ".idea", ".fleet", ".sass-cache", ".tmp", ".tmp.drivedownload", ".tmp.driveupload", "walestown public_html", "node_modules", "__pycache__", "vendor"],
+    "ignore_files": [".DS_Store", "Thumbs.db", "Desktop.ini", "sftp.json", "hooks.json", ".gitignore", ".gitattributes", "SKILL.md", "AGENTS.md", ".uploadignore"],
+    "ignore_ext": [".log", ".lock", ".pyc", ".pyo", ".bak", ".tmp", ".swp", ".swo", ".map", ".py", ".md", ".mdc", ".psd", ".ai"]
+  }
+}
